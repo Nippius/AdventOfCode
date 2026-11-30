@@ -1,6 +1,5 @@
 namespace AdventOfCode2025.Day04;
 
-using System;
 using Grid = char[,];
 
 public static class Day04

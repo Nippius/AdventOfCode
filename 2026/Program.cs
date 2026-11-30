@@ -1,0 +1,25 @@
+using AdventOfCode2026.Day01;
+using AdventOfCode2026.Day02;
+using AdventOfCode2026.Day03;
+using AdventOfCode2026.Day04;
+using AdventOfCode2026.Day05;
+using AdventOfCode2026.Day06;
+using AdventOfCode2026.Day07;
+using AdventOfCode2026.Day08;
+using AdventOfCode2026.Day09;
+using AdventOfCode2026.Day10;
+using AdventOfCode2026.Day11;
+using AdventOfCode2026.Day12;
+
+Day01.Execute();
+Day02.Execute();
+Day03.Execute();
+Day04.Execute();
+Day05.Execute();
+Day06.Execute();
+Day07.Execute();
+Day08.Execute();
+Day09.Execute();
+Day10.Execute();
+Day11.Execute();
+Day12.Execute();
