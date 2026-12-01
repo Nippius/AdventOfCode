@@ -1,10 +1,16 @@
 # Decrypt input data and problem information
 
-$7ZipExecutablePath = 'C:\Program Files\7-Zip\7z.exe'
+try
+{
+    $7ZipExecutablePath = Get-Command '7z.exe' -ErrorAction Stop
+}catch{
+    Write-Error "7Zip not found"
+    exit 1
+}
+
 $ZipPassword = $Env:AoCZipPassword
 $parallelProcesses = [System.Collections.Generic.List[System.Diagnostics.Process]]::new()
 
-if ($false -eq (Test-Path $7ZipExecutablePath)) { Write-Error "7zip not found." }
 if ([string]::IsNullOrEmpty($ZipPassword)) { Write-Error "Zip password not defined" }
 
 $filesToUnzip = Get-ChildItem -Include ('input.zip', 'problem.zip') -r
